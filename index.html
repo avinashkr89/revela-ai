@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" sizes="512x512" href="/icon-512.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Revela AI Images</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0A0A0A" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes bounce { 
+        from { transform: translateY(0px) scale(1) rotate(0deg); } 
+        to { transform: translateY(30px) scale(1.05) rotate(5deg); } 
+      }
+    </style>
+    <script>
+      // Set theme on initial load
+      if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "framer-motion": "https://aistudiocdn.com/framer-motion@^11.3.19"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-100 dark:bg-[#0A0A0A] text-black dark:text-white antialiased selection:bg-black/20 dark:selection:bg-white/20">
+    <div class="fixed top-0 left-0 w-full h-full -z-10 overflow-hidden">
+        <div class="absolute top-[10vh] left-[10vw] w-[300px] h-[300px] bg-purple-500/50 dark:bg-purple-500/30 rounded-full filter blur-3xl opacity-50 animate-[bounce_10s_infinite_alternate]"></div>
+        <div class="absolute top-[40vh] left-[60vw] w-[400px] h-[400px] bg-sky-500/50 dark:bg-sky-500/30 rounded-full filter blur-3xl opacity-50 animate-[bounce_12s_infinite_alternate_backwards]"></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/service-worker.js')
+            .then(registration => {
+              console.log('ServiceWorker registration successful with scope: ', registration.scope);
+            })
+            .catch(err => {
+              console.log('ServiceWorker registration failed: ', err);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

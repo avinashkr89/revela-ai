@@ -1,0 +1,26 @@
+<svg width="512" height="512" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ef4444" />
+        <stop offset="100%" stop-color="#f97316" />
+        </linearGradient>
+        <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f97316" />
+        <stop offset="100%" stop-color="#eab308" />
+        </linearGradient>
+        <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#22c55e" />
+        <stop offset="100%" stop-color="#06b6d4" />
+        </linearGradient>
+        <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0ea5e9" />
+        <stop offset="100%" stop-color="#8b5cf6" />
+        </linearGradient>
+    </defs>
+    <rect width="100" height="100" rx="20" fill="#0A0A0A"/>
+    <circle cx="50" cy="50" r="10" fill="white" />
+    <path d="M50 50 L 50 15 A 35 35 0 0 1 85 50 Z" fill="url(#grad1)" transform="rotate(45 50 50)"/>
+    <path d="M50 50 L 85 50 A 35 35 0 0 1 50 85 Z" fill="url(#grad2)" transform="rotate(45 50 50)"/>
+    <path d="M50 50 L 50 85 A 35 35 0 0 1 15 50 Z" fill="url(#grad3)" transform="rotate(45 50 50)"/>
+    <path d="M50 50 L 15 50 A 35 35 0 0 1 50 15 Z" fill="url(#grad4)" transform="rotate(45 50 50)"/>
+</svg>

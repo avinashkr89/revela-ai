@@ -1,0 +1,5 @@
+{
+  "name": "Revela AI Images",
+  "description": "A professional, privacy-focused AI image generation platform powered by Google Gemini, featuring a credit-based system, secure authentication, and an Admin dashboard for manual UPI payment approvals.",
+  "requestFramePermissions": []
+}
